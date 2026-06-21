@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FERN & FOLD — Contemporary Fashion</title>
+<meta name="theme-color" content="#F2EFE9">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="description" content="FERN & FOLD — considered fashion, cut for movement. Shop dresses, knitwear, outerwear and accessories.">
+
+<!-- Google Fonts: Fraunces (display/editorial) + Manrope (body/UI) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= ANNOUNCEMENT BAR ================= -->
+<div class="announce-bar">
+  <p>Free shipping on orders over ₹1,999 &nbsp;•&nbsp; Use code <strong>FERN10</strong> for 10% off your first order</p>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <a href="#home" class="logo">FERN <span>&amp;</span> FOLD</a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#shop" class="nav-link">Shop</a>
+      <a href="#offer" class="nav-link">Offers</a>
+      <a href="#reviews" class="nav-link">Reviews</a>
+      <a href="#footer" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-icons">
+      <button class="icon-btn" id="searchToggle" aria-label="Search products">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <button class="icon-btn" id="cartToggle" aria-label="Open cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="search-bar" id="searchBar">
+    <i class="fa-solid fa-magnifying-glass search-bar-icon"></i>
+    <input type="text" id="searchInput" placeholder="Search dresses, tops, jackets...">
+    <button id="searchClose" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-text reveal">
+    <span class="eyebrow">New Season — 2026</span>
+    <h1>Wear the<br><em>Season</em> Forward</h1>
+    <p>Considered fashion, cut for movement. A small edit of pieces built to outlast the trend cycle.</p>
+    <div class="hero-actions">
+      <a href="#shop" class="btn btn-primary">Shop the Edit</a>
+      <a href="#offer" class="btn btn-ghost">View Offers</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=80"
+         alt="Model wearing the new season FERN & FOLD collection"
+         onerror="this.onerror=null;this.src='https://picsum.photos/seed/fernfold-hero/900/1100'">
+    <div class="hero-spine">FERN &amp; FOLD — ONLINE STORE — EST. 2026</div>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<section class="trust-strip reveal">
+  <div class="trust-item"><i class="fa-solid fa-truck-fast"></i><span>Free Shipping ₹1,999+</span></div>
+  <div class="trust-item"><i class="fa-solid fa-arrow-rotate-left"></i><span>7-Day Easy Returns</span></div>
+  <div class="trust-item"><i class="fa-solid fa-lock"></i><span>Secure Checkout</span></div>
+  <div class="trust-item"><i class="fa-solid fa-headset"></i><span>Support, 7 Days a Week</span></div>
+</section>
+
+<!-- ================= OFFER / SALE BANNER ================= -->
+<section class="offer-banner reveal" id="offer">
+  <div class="offer-content">
+    <span class="offer-tag">Limited Time</span>
+    <h2>End of Season Sale<br>Up to 40% Off</h2>
+    <p>Selected dresses, knitwear and outerwear. Sale ends in:</p>
+    <div class="countdown" id="countdown">
+      <div class="cd-block"><span id="cdDays">00</span><label>Days</label></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-block"><span id="cdHours">00</span><label>Hrs</label></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-block"><span id="cdMins">00</span><label>Min</label></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-block"><span id="cdSecs">00</span><label>Sec</label></div>
+    </div>
+    <a href="#shop" class="btn btn-light">Shop the Sale</a>
+  </div>
+</section>
+
+<!-- ================= CATEGORY HIGHLIGHTS ================= -->
+<section class="categories">
+  <h2 class="section-title reveal">Shop by Category</h2>
+  <div class="category-grid" id="categoryGrid"><!-- rendered by JS --></div>
+</section>
+
+<!-- ================= CATALOGUE / SHOP ================= -->
+<section class="shop" id="shop">
+  <h2 class="section-title reveal">The Collection</h2>
+
+  <div class="filter-pills" id="filterPills">
+    <button class="pill active" data-filter="All">All</button>
+    <button class="pill" data-filter="Dresses">Dresses</button>
+    <button class="pill" data-filter="Tops">Tops</button>
+    <button class="pill" data-filter="Bottoms">Bottoms</button>
+    <button class="pill" data-filter="Outerwear">Outerwear</button>
+    <button class="pill" data-filter="Accessories">Accessories</button>
+  </div>
+
+  <div class="product-grid" id="productGrid"><!-- rendered by JS --></div>
+  <p class="no-results" id="noResults" hidden>No pieces match your search. Try a different term or category.</p>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials" id="reviews">
+  <h2 class="section-title reveal">What Customers Say</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial-card reveal">
+      <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+      <p>"The linen wrap dress fits exactly like the size guide promised. Fast shipping, and the packaging alone felt premium."</p>
+      <span class="testimonial-name">Ananya R. — Lucknow</span>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+      <p>"Returned one item and the process took two clicks. That alone earned my next order — the wool blazer is on its way."</p>
+      <span class="testimonial-name">Karthik M. — Bengaluru</span>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+      <p>"Quality is noticeably better than what I've ordered elsewhere at this price. The straight jeans are now in every wash."</p>
+      <span class="testimonial-name">Priya S. — Delhi</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter reveal">
+  <h2>Join the List</h2>
+  <p>First access to new drops and subscriber-only offers.</p>
+  <form id="newsletterForm" class="newsletter-form">
+    <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+    <button type="submit" class="btn btn-primary">Subscribe</button>
+  </form>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer" id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#home" class="logo">FERN <span>&amp;</span> FOLD</a>
+      <p>Considered fashion, cut for movement. Designed for the way people actually live and dress.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <a href="#shop">Dresses</a>
+      <a href="#shop">Tops</a>
+      <a href="#shop">Outerwear</a>
+      <a href="#shop">Accessories</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Help</h4>
+      <a href="#">Shipping &amp; Returns</a>
+      <a href="#">Size Guide</a>
+      <a href="#">Track Order</a>
+      <a href="#footer">Contact Us</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Sustainability</a>
+      <a href="#">Careers</a>
+      <a href="#">Press</a>
+    </div>
+  </div>
+
+  <div class="payment-row">
+    <i class="fa-brands fa-cc-visa"></i>
+    <i class="fa-brands fa-cc-mastercard"></i>
+    <i class="fa-brands fa-google-pay"></i>
+    <i class="fa-solid fa-qrcode"></i>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 FERN &amp; FOLD. All rights reserved. — Demo storefront built by <strong>Nexora Labs</strong>.</p>
+  </div>
+</footer>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="cart-drawer-header">
+    <h3>Your Bag <span id="cartDrawerCount">(0)</span></h3>
+    <button id="cartClose" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-empty" id="cartEmpty">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <p>Your bag is empty — time to fix that.</p>
+    <a href="#shop" class="btn btn-primary" id="cartEmptyShopBtn">Start Shopping</a>
+  </div>
+
+  <div class="cart-drawer-footer" id="cartDrawerFooter">
+    <div class="cart-subtotal-row">
+      <span>Subtotal</span>
+      <span id="cartSubtotal">₹0</span>
+    </div>
+    <p class="cart-note">Shipping and taxes calculated at checkout.</p>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+  </div>
+</aside>
+
+<!-- ================= CHECKOUT MODAL ================= -->
+<div class="modal-overlay" id="checkoutOverlay">
+  <div class="checkout-modal" id="checkoutModal">
+
+    <div id="checkoutStep1">
+      <div class="checkout-header">
+        <h3>Checkout</h3>
+        <button id="checkoutClose" aria-label="Close checkout"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="checkout-summary" id="checkoutSummary"></div>
+
+      <div class="checkout-totals">
+        <div class="totals-row"><span>Subtotal</span><span id="checkoutSubtotal">₹0</span></div>
+        <div class="totals-row"><span>Shipping</span><span id="checkoutShipping">₹0</span></div>
+        <div class="totals-row total"><span>Total</span><span id="checkoutTotal">₹0</span></div>
+      </div>
+
+      <form class="checkout-form" id="checkoutForm">
+        <input type="text" placeholder="Full name" required>
+        <input type="text" placeholder="Delivery address" required>
+        <input type="tel" placeholder="Phone number" required pattern="[0-9]{10}" maxlength="10">
+        <button type="submit" class="btn btn-primary btn-block">Place Order — <span id="placeOrderTotal">₹0</span></button>
+        <p class="demo-disclaimer"><i class="fa-solid fa-circle-info"></i> This is a portfolio demo. No real payment is processed.</p>
+      </form>
+    </div>
+
+    <div id="checkoutStep2" hidden>
+      <div class="success-state">
+        <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+        <h3>Order Placed</h3>
+        <p>This is a demo order — no real payment was processed and nothing will be shipped.</p>
+        <p class="order-id" id="orderId"></p>
+        <button class="btn btn-primary" id="continueShoppingBtn">Continue Shopping</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================= TOAST ================= -->
+<div class="toast" id="toast"></div>
+
+<!-- ================= BACK TO TOP ================= -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
